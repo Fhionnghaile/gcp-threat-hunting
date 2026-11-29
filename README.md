@@ -1,5 +1,7 @@
 # GCP Threat-Hunting pipeline
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/gcp-threat-hunting/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/gcp-threat-hunting)
+
 <!-- at-a-glance -->
 > **Threat-hunting over GCP logs: detections as queries you can run, test and version.**  
 > **Result:** 2 tests; detections as reviewable, version-controlled queries.  
